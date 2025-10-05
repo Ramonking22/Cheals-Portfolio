@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cheal's Tech Portfolio</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <style>
+        .about, .how-we-work, .industries, .faq, .testimonials, .quick-contact {
+            background: #1e294a;
+            border-radius: 10px;
+            margin: 40px auto;
+            max-width: 900px;
+            padding: 40px 20px;
+        }
+        .about h2, .how-we-work h2, .industries h2, .faq h2, .testimonials h2, .quick-contact h2 {
+            color: #ff6600;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        .about-team-img {
+            display: block;
+            margin: 0 auto 20px auto;
+            border-radius: 50%;
+            width: 120px;
+            height: 120px;
+            object-fit: cover;
+            border: 4px solid #ff6600;
+        }
+        .industries-list, .feature-list, .how-steps, .testimonial-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+            margin-top: 20px;
+        }
+        .industry-item, .feature-item, .how-step, .testimonial-item {
+            background: #162040;
+            border: 1px solid #ff6600;
+            border-radius: 8px;
+            padding: 20px;
+            width: 220px;
+            text-align: center;
+            margin-bottom: 10px;
+        }
+        .feature-item h3 {
+            color: #ff6600;
+            margin-bottom: 10px;
+        }
+        .feature-icon {
+            width: 48px;
+            height: 48px;
+            margin-bottom: 10px;
+        }
+        .industry-icon {
+            width: 36px;
+            height: 36px;
+            margin-bottom: 8px;
+        }
+        .how-step h4 {
+            color: #ff6600;
+            margin-bottom: 10px;
+        }
+        .testimonial-item img {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            margin-bottom: 10px;
+            border: 2px solid #ff6600;
+        }
+        .faq-list {
+            margin-top: 20px;
+        }
+        .faq-q {
+            color: #ff6600;
+            font-weight: bold;
+            margin-top: 15px;
+        }
+        .faq-a {
+            margin-bottom: 10px;
+        }
+        .quick-contact form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        .quick-contact input, .quick-contact textarea {
+            padding: 10px;
+            border-radius: 5px;
+            border: 1px solid #ff6600;
+            background: #0c1630;
+            color: #fff;
+            font-size: 1rem;
+        }
+        .quick-contact button {
+            background: #ff6600;
+            color: #fff;
+            border: none;
+            border-radius: 5px;
+            padding: 10px 0;
+            font-size: 1rem;
+            cursor: pointer;
+        }
+        .scroll-top {
+            position: fixed;
+            right: 20px;
+            bottom: 30px;
+            background: #ff6600;
+            color: #fff;
+            border: none;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            font-size: 1.5rem;
+            cursor: pointer;
+            display: none;
+            z-index: 999;
+        }
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            max-width: 900px;
+            margin: 0 auto;
+            color: #fff;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+        .footer-section {
+            flex: 1;
+            min-width: 200px;
+        }
+        .footer-section h4 {
+            color: #ff6600;
+            margin-bottom: 10px;
+        }
+        .social-links a svg {
+            vertical-align: middle;
+            margin-right: 12px;
+        }
+        @media (max-width: 700px) {
+            .industries-list, .feature-list, .how-steps, .testimonial-list {
+                flex-direction: column;
+                align-items: center;
+            }
+            .footer-content {
+                flex-direction: column;
+                gap: 20px;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">Cheal's Tech</div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="team.html">Our Team</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+            <div class="nav-toggle" id="navToggle">&#9776;</div>
+        </nav>
+    </header>
+    <main>
+        <section class="hero">
+            <h1>Empowering Shopify Store Owners</h1>
+            <p>We help Shopify store owners grow with expert tech solutions, marketing, and support.</p>
+            <a href="services.html" class="cta-btn">Explore Our Services</a>
+        </section>
+        <section class="about">
+            <h2>About Us</h2>
+            <img src="/images/Home -/miss racheal.jpg" alt="Cheal's Tech Team" class="about-team-img">
+            <p>
+                Cheal's Tech is a team of passionate professionals dedicated to helping eCommerce businesses thrive. 
+                With years of experience in Shopify development, digital marketing, and business automation, 
+                we deliver tailored solutions that drive growth, efficiency, and customer satisfaction.
+            </p>
+            <p>
+                Our mission is to empower store owners with the tools and support they need to succeed in a competitive online marketplace.
+            </p>
+            <ul>
+                <li>Founded in 2020, serving 100+ Shopify businesses worldwide</li>
+                <li>Certified Shopify Partners & Google Marketing Experts</li>
+                <li>Based in Lagos, Nigeria, with a global remote team</li>
+            </ul>
+        </section>
+        <section class="features">
+            <h2>Why Choose Cheal's Tech?</h2>
+            <div class="feature-list">
+                <div class="feature-item">
+                    <img src="/images/Network Partners -/imgi_3_image-6.jpeg" alt="Shopify Icon" class="feature-icon">
+                    <h3>Shopify Store Setup</h3>
+                    <p>Theme installation, customization, and automation for your Shopify store.</p>
+                </div>
+                <div class="feature-item">
+                    <img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Marketing Icon" class="feature-icon">
+                    <h3>Digital Marketing</h3>
+                    <p>SEO, PPC, social media, and email campaigns to boost your sales and brand awareness.</p>
+                </div>
+                <div class="feature-item">
+                    <img src="https://cdn-icons-png.flaticon.com/512/1828/1828911.png" alt="Support Icon" class="feature-icon">
+                    <h3>Support & Maintenance</h3>
+                    <p>24/7 support and ongoing maintenance for peace of mind and smooth operations.</p>
+                </div>
+                <div class="feature-item">
+                    <img src="https://cdn-icons-png.flaticon.com/512/2910/2910791.png" alt="Analytics Icon" class="feature-icon">
+                    <h3>Analytics & Reporting</h3>
+                    <p>Track your growth with actionable insights, custom dashboards, and monthly reports.</p>
+                </div>
+                <div class="feature-item">
+                    <img src="https://cdn-icons-png.flaticon.com/512/1055/1055687.png" alt="App Icon" class="feature-icon">
+                    <h3>Custom App Development</h3>
+                    <p>Build unique Shopify apps and integrations tailored to your business needs.</p>
+                </div>
+            </div>
+        </section>
+        <section class="how-we-work">
+            <h2>How We Work</h2>
+            <div class="how-steps">
+                <div class="how-step">
+                    <h4>1. Free Consultation</h4>
+                    <p>We discuss your business goals and challenges to understand your needs.</p>
+                </div>
+                <div class="how-step">
+                    <h4>2. Strategy & Planning</h4>
+                    <p>We create a custom plan and roadmap for your Shopify store and marketing.</p>
+                </div>
+                <div class="how-step">
+                    <h4>3. Implementation</h4>
+                    <p>Our experts build, optimize, and launch your store and campaigns.</p>
+                </div>
+                <div class="how-step">
+                    <h4>4. Ongoing Support</h4>
+                    <p>We monitor, maintain, and help you grow with regular updates and support.</p>
+                </div>
+            </div>
+        </section>
+        <section class="industries">
+            <h2>Industries We Serve</h2>
+            <div class="industries-list">
+                <div class="industry-item">
+                    <img src="https://cdn-icons-png.flaticon.com/512/892/892458.png" alt="Fashion" class="industry-icon">
+                    Fashion & Apparel
+                </div>
+                <div class="industry-item">
+                    <img src="https://cdn-icons-png.flaticon.com/512/2921/2921822.png" alt="Beauty" class="industry-icon">
+                    Health & Beauty
+                </div>
+                <div class="industry-item">
+                    <img src="https://cdn-icons-png.flaticon.com/512/1041/1041916.png" alt="Electronics" class="industry-icon">
+                    Electronics
+                </div>
+                <div class="industry-item">
+                    <img src="https://cdn-icons-png.flaticon.com/512/3075/3075977.png" alt="Home" class="industry-icon">
+                    Home & Living
+                </div>
+                <div class="industry-item">
+                    <img src="https://cdn-icons-png.flaticon.com/512/1046/1046784.png" alt="Food" class="industry-icon">
+                    Food & Beverage
+                </div>
+                <div class="industry-item">
+                    <img src="https://cdn-icons-png.flaticon.com/512/1041/1041913.png" alt="Sports" class="industry-icon">
+                    Sports & Outdoors
+                </div>
+                <div class="industry-item">
+                    <img src="https://cdn-icons-png.flaticon.com/512/1041/1041917.png" alt="Jewelry" class="industry-icon">
+                    Jewelry & Accessories
+                </div>
+                <div class="industry-item">
+                    <img src="https://cdn-icons-png.flaticon.com/512/1041/1041918.png" alt="Art" class="industry-icon">
+                    Art & Crafts
+                </div>
+            </div>
+        </section>
+        <section class="testimonials">
+            <h2>What Our Clients Say</h2>
+            <div class="testimonial-list">
+                <div class="testimonial-item">
+                    <img src="https://ui-avatars.com/api/?name=Sarah+K&background=ff6600&color=fff" alt="Sarah K">
+                    <p><strong>Sarah K.</strong></p>
+                    <p>"Cheal's Tech transformed my Shopify store and helped me double my sales in 3 months!"</p>
+                </div>
+                <div class="testimonial-item">
+                    <img src="https://ui-avatars.com/api/?name=Mike+L&background=ff6600&color=fff" alt="Mike L">
+                    <p><strong>Mike L.</strong></p>
+                    <p>"Their support team is always available and solved every issue quickly."</p>
+                </div>
+                <div class="testimonial-item">
+                    <img src="https://ui-avatars.com/api/?name=Priya+S&background=ff6600&color=fff" alt="Priya S">
+                    <p><strong>Priya S.</strong></p>
+                    <p>"The marketing strategies brought in new customers and improved my ROI."</p>
+                </div>
+                <div class="testimonial-item">
+                    <img src="https://ui-avatars.com/api/?name=David+O&background=ff6600&color=fff" alt="David O">
+                    <p><strong>David O.</strong></p>
+                    <p>"The analytics dashboard gives me full control over my business growth."</p>
+                </div>
+            </div>
+        </section>
+        <section class="faq">
+            <h2>Frequently Asked Questions</h2>
+            <div class="faq-list">
+                <div>
+                    <div class="faq-q">Do you only work with Shopify stores?</div>
+                    <div class="faq-a">We specialize in Shopify, but also support WooCommerce and BigCommerce platforms.</div>
+                </div>
+                <div>
+                    <div class="faq-q">How quickly can you launch my store?</div>
+                    <div class="faq-a">Most stores are launched within 2-4 weeks, depending on complexity and requirements.</div>
+                </div>
+                <div>
+                    <div class="faq-q">Do you offer ongoing support?</div>
+                    <div class="faq-a">Yes! We provide 24/7 support and maintenance packages for all clients.</div>
+                </div>
+                <div>
+                    <div class="faq-q">Can you help with marketing and ads?</div>
+                    <div class="faq-a">Absolutely. Our team includes certified digital marketers for SEO, PPC, and social media.</div>
+                </div>
+                <div>
+                    <div class="faq-q">How do I get started?</div>
+                    <div class="faq-a">Just fill out the contact form below or book a free consultation call.</div>
+                </div>
+            </div>
+        </section>
+        <section class="quick-contact" id="contactForm">
+            <h2>Quick Contact</h2>
+            <form action="https://formspree.io/f/xldpllll" method="POST">
+                    <input type="text" name="name" placeholder="Your Name" required>
+                    <input type="email" name="email" placeholder="Your Email" required>
+                    <input type="text" name="subject" placeholder="Subject">
+                    <textarea name="message" placeholder="Your Message" required></textarea>
+                    <button type="submit">Send Message</button>
+                </form>
+        </section>
+    </main>
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>About Cheal's Tech</h4>
+                <p>We strive to deliver efficient, effective, and relevant quality services and solutions. Get the real world IT industrial experience with Cheal's Tech.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Useful Links</h4>
+                <ul style="list-style:none; padding:0;">
+                    <li><a href="index.html" style="color:#fff;">Home</a></li>
+                    <li><a href="team.html" style="color:#fff;">Our Team</a></li>
+                    <li><a href="services.html" style="color:#fff;">Services</a></li>
+                    <li><a href="contact.html" style="color:#fff;">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <p>Email: <a href="mailto:ololaderacheeall@gmail.com" style="color:#ff6600;">ololaderacheeall@gmail.com</a></p>
+                <p>Phone: +234 701 128 2819</p>
+                <p>Location: Lagos, Nigeria</p>
+            </div>
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook">
+                        <svg width="28" height="28" viewBox="0 0 32 32" fill="#fff"><circle cx="16" cy="16" r="16" fill="#ff6600"/><path d="M21 11h-2c-.6 0-1 .4-1 1v2h3v3h-3v7h-3v-7h-2v-3h2v-2c0-2.2 1.8-4 4-4h2v3z" fill="#fff"/></svg>
+                    </a>
+                    <a href="#" aria-label="Twitter">
+                        <svg width="28" height="28" viewBox="0 0 32 32" fill="#fff"><circle cx="16" cy="16" r="16" fill="#ff6600"/><path d="M24 12.2c-.6.3-1.2.5-1.9.6.7-.4 1.2-1 1.5-1.7-.7.4-1.4.7-2.2.9-.7-.7-1.7-1.1-2.7-1.1-2 0-3.5 1.6-3.5 3.5 0 .3 0 .6.1.9-2.9-.1-5.5-1.5-7.2-3.7-.3.6-.5 1.2-.5 1.9 0 1.3.7 2.5 1.8 3.2-.6 0-1.2-.2-1.7-.5v.1c0 1.8 1.3 3.3 3 3.6-.3.1-.6.2-.9.2-.2 0-.4 0-.6-.1.4 1.3 1.6 2.2 3 2.2-1.1.9-2.5 1.4-4 1.4-.3 0-.6 0-.8-.1 1.4.9 3 1.5 4.7 1.5 5.6 0 8.7-4.6 8.7-8.7v-.4c.6-.4 1.1-1 1.5-1.6z" fill="#fff"/></svg>
+                    </a>
+                    <a href="#" aria-label="LinkedIn">
+                        <svg width="28" height="28" viewBox="0 0 32 32" fill="#fff"><circle cx="16" cy="16" r="16" fill="#ff6600"/><rect x="10" y="13" width="2" height="7" fill="#fff"/><rect x="10" y="10" width="2" height="2" fill="#fff"/><rect x="14" y="13" width="2" height="7" fill="#fff"/><rect x="18" y="15" width="2" height="5" fill="#fff"/><rect x="14" y="10" width="2" height="2" fill="#fff"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div style="text-align:center; margin-top:30px; color:#fff;">
+            &copy; 2025 Cheal's Tech. All rights reserved.
+        </div>
+    </footer>
+    <button class="scroll-top" id="scrollTopBtn">&#8679;</button>
+    <script src="js/main.js"></script>
+    <script>
+        // Scroll-to-top button logic
+        const scrollBtn = document.getElementById('scrollTopBtn');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 300) {
+                scrollBtn.style.display = 'block';
+            } else {
+                scrollBtn.style.display = 'none';
+            }
+        });
+        scrollBtn.onclick = () => window.scrollTo({top:0,behavior:'smooth'});
+
+        document.addEventListener("DOMContentLoaded", function() {
+              const form = document.getElementById('contactForm');
+              const successDiv = document.getElementById('form-success');
+              form.addEventListener('submit', function(e) {
+                e.preventDefault();
+                const data = new FormData(form);
+                fetch(form.action, {
+                  method: "POST",
+                  body: data,
+                  headers: {
+                    'Accept': 'application/json'
+                  }
+                }).then(response => {
+                  if (response.ok) {
+                    form.reset();
+                    successDiv.style.display = "block";
+                  } else {
+                    response.json().then(data => {
+                      successDiv.textContent = data.error || "Oops! There was a problem.";
+                      successDiv.style.display = "block";
+                    });
+                  }
+                }).catch(() => {
+                  successDiv.textContent = "Oops! There was a problem.";
+                  successDiv.style.display = "block";
+                });
+              });
+            });
+    </script>
+</body>
+</html>
